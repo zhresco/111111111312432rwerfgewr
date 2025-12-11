@@ -1,0 +1,22 @@
+﻿<Window x:Class="WPFdostovalov.Windows.EditUser"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFdostovalov.Windows"
+        mc:Ignorable="d"
+        Title="Редактирование пользователя" Height="265" Width="318">
+    <Grid>
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="27,30,0,0" VerticalAlignment="Top"/>
+        <Label Content="Пароль" HorizontalAlignment="Left" Margin="27,63,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="TbLogin" HorizontalAlignment="Left" Margin="100,34,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="181"/>
+        <TextBox x:Name="TbPassword" HorizontalAlignment="Left" Margin="100,67,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="181"/>
+        <ComboBox x:Name="CmbxRole" HorizontalAlignment="Left" Margin="100,100,0,0" VerticalAlignment="Top" Width="181" Height="18"/>
+        <Label Content="Роль" HorizontalAlignment="Left" Margin="27,96,0,0" VerticalAlignment="Top"/>
+        <Label Content="Дата последнего захода" HorizontalAlignment="Left" Margin="27,132,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.498,0.271"/>
+        <DatePicker x:Name="DtpLastLoginDate" HorizontalAlignment="Left" Margin="181,132,0,0" VerticalAlignment="Top"/>
+        <CheckBox x:Name="ChkbxPasswordChanged" Content="Пароль изменен" HorizontalAlignment="Left" Margin="27,175,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="BtnEditUser" Content="Изменить" HorizontalAlignment="Left" Margin="27,204,0,0" VerticalAlignment="Top" Width="254"/>
+
+    </Grid>
+</Window>
